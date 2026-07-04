@@ -1,4 +1,4 @@
-# PicoSAM3
+# Segmentation on the Edge with PicoSAM3
 
 PicoSAM3 is a lightweight promptable image segmentation model distilled from
 SAM3, deployed to two edge AI platforms: the Sony IMX500 AI camera and the
