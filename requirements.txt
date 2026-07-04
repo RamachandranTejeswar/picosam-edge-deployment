@@ -1,0 +1,36 @@
+# PicoSAM3 — PyTorch pipeline (pytorch_pipeline/, data_prep/)
+# Covers: train.py, prune.py, quantize.py, sam2/sam3_teacher_precompute.py,
+# create_coco_subset.ipynb, create_tfrecords.py
+#
+# Install PyTorch first (CUDA build), then the rest of this file:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   pip install -r requirements.txt
+#
+# SAM2 and SAM3 are not on PyPI under these names — install from source:
+#   pip install git+https://github.com/facebookresearch/sam2.git
+#   (SAM3 install method depends on your access — see sam3/ if vendored separately)
+
+numpy
+scipy
+pillow
+opencv-python
+tqdm
+einops
+pycocotools
+cython
+wandb
+setuptools
+hydra-core
+omegaconf
+
+# ONNX export / quantization (quantize.py, imx500_convert.py)
+onnx
+onnxruntime
+onnxruntime-gpu
+onnxconverter-common
+model-compression-toolkit
+mct-quantizers
+edge-mdt
+
+# Profiling (profiling/macs.py)
+ptflops

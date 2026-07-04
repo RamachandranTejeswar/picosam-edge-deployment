@@ -1,0 +1,23 @@
+# CMakeLists.txt for PicoSAM3 segmentation example
+
+cmake_minimum_required(VERSION 3.18)
+
+add_executable_m7(picosam3_segment_usb
+    picosam3_segment.cc
+)
+
+target_link_libraries(picosam3_segment_usb
+    libs_base-m7_freertos
+    libs_camera_freertos
+    libs_rpc_http_server
+    libs_tensorflow-m7
+    libs_tpu_freertos
+    libs_cdc_eem_freertos
+    libs_cdc_acm_freertos
+)
+
+# Embed model as filesystem data
+target_add_datas(picosam3_segment_usb
+    DATAS
+        "baseline_tf_int8_edgetpu.tflite>/models/baseline_tf_int8_edgetpu.tflite"
+)

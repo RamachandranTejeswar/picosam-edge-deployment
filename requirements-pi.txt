@@ -1,0 +1,10 @@
+# PicoSAM3 — Raspberry Pi on-device deployment
+# Covers: imx500_deploy.py (needs picamera2 + IMX500 firmware, Pi OS only),
+# pi_deploy.py (CPU-only baseline via ONNX Runtime)
+#
+#   pip install -r requirements-pi.txt
+
+picamera2
+opencv-python
+numpy
+onnxruntime

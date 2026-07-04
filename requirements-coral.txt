@@ -1,0 +1,20 @@
+# PicoSAM3 — Coral conversion, benchmarking & board client, matches your .venv_coral (TF 2.15)
+# Covers: coral_convert_tf.py, coral_export.py, coral_benchmark.py,
+# picosam3_segment_client.py, profiling/get_macs.py, profiling/get_params.py
+#
+#   pip install -r requirements-coral.txt
+
+tensorflow==2.15.0
+onnx==1.14.0
+onnx-tf
+tensorflow_addons==0.23.0
+tensorflow_probability
+pycocotools
+numpy
+pillow
+tqdm
+torch   # needed only for loading teacher .pt cache files
+pycoral
+tflite-runtime
+requests
+opencv-python

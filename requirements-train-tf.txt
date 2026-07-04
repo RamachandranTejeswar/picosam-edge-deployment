@@ -1,0 +1,12 @@
+# PicoSAM3 — TF/Keras training pipeline (tf_pipeline/), matches your .venv_train (TF 2.17)
+# Covers: train_tf.py, prune_tf.py, dataset_tf.py, create_tfrecords.py
+#
+#   pip install -r requirements-train-tf.txt
+
+tensorflow==2.17.*
+pycocotools
+tqdm
+pillow
+wandb
+numpy
+torch   # needed only for loading teacher .pt cache files

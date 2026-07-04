@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model artifacts / weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.tflite
+*.onnx
+*.pb
+
+# Data
+*.csv
+*.npy
+*.npz
+data/
+datasets/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+runs/
+wandb/
